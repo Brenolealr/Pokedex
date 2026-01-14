@@ -189,6 +189,23 @@ img:hover{
     transform: translateY(-10px);
 }
 
+/*BUG*/
+.card.bug{
+    border-top: 8px solid;
+    border-color: darkolivegreen;
+}
+
+.card.bug img{
+    border-color: darkolivegreen;
+}
+
+.card.bug:hover{
+    box-shadow: 0 8px 20px darkolivegreen;
+    transform: translateY(-10px);
+}
+
+
+
 /* Isso faz as tags ficarem uma do lado da outra */
 .tipos{
     display: flex;
@@ -213,3 +230,4 @@ img:hover{
 .tag-fogo{background-color: orangered;}
 .tag-voador{background-color: cadetblue;}
 .tag-agua{background-color: royalblue;}
+.tag-bug{background-color: darkolivegreen;}
