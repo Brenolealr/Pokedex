@@ -200,7 +200,7 @@ img:hover{
 }
 
 .card.bug:hover{
-    box-shadow: 0 8px 20px darkolivegreen;
+    box-shadow: 0 8px 20px rgba(85, 107, 47, 0.5);
     transform: translateY(-10px);
 }
 
