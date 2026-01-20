@@ -19,40 +19,56 @@ body{
 
 .pokebola-topo{
     width: 100%;
-    margin-bottom: 40px;
+    margin-bottom: 20px;
+    position: relative;
 }
- /* Faixa Vermelha no Topo */
- .parte-superior{
-    background-color: brown;
-    height: 100px;
-    width: 100%;
-    border-bottom: 8px solid black;
- }
+ 
 
 /* Linha Preta com o Botão */
 .linha-central{
     background-color: black;
-    height: 15px;
+    height: 15px;           
     width: 100%;
+    border-top: black;
+    border-bottom: 2px solid black;
+    }
+
+.parte-superior{
+    background-color: brown; /* Vermelho mais vivo */
+    height: 120px;
+    width: 100%;
+    border-bottom: 8px solid black;
     display: flex;
     justify-content: center;
     align-items: center;
-    position: relative;
+    }
+
+.parte-inferior{
+    background-color: whitesmoke;
+    height: 50px;
+    width: 100%;
+    box-shadow: none;
+    border: none;
 }
 
 /* O Círculo da Pokebola */
 .botao-pokebola{
-    width: 60px;
-    height: 60px;
+    width: 70px;
+    height: 70px;
     background-color: white;
     border: 10px solid black;
     border-radius: 50%;
     position: absolute;
-    left: 50%;
-    top: 50%;
-    transform: translate(-50%, -50%);
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
     z-index: 10;
+    
+    /* Centralização Absoluta na tela */
+    left: 50%;           /* Ajuste fino para ficar bem no meio da linha preta */
+    transform: translateX(-50%); /* Centraliza horizontalmente */
+
+
+    top: 92px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 10;            /* Garante que fique acima da linha preta */
 }
 
 .container{
@@ -65,6 +81,76 @@ body{
     width: 100%;
     max-width: 1200px;
 }
+
+
+.titulo-pokedex{
+    color: whitesmoke;
+    font-family: 'Arial Black', sans-serif;
+    font-size: 50px;
+    margin: 0;
+    text-transform: uppercase;
+    text-shadow: 4px 4px 0px black;
+    letter-spacing: 4px;
+    z-index: 2;
+
+}
+
+
+.busca-container{
+    position: absolute;
+    top: 145px;             /* Ajustado para ficar na parte branca */
+    right: 40px;
+    z-index: 20;
+}
+
+.search-box {
+    display: flex;
+    background: whitesmoke;
+    border: 3px solid black;
+    border-radius: 20px;
+    padding: 5px 15px;
+    width: 250px;
+}
+
+.search-box-estatica{
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    background-color: whitesmoke;
+    height: 50px;
+    border-radius: 25px;
+    border: 3px solid black;
+    width: 250px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+
+#input-busca {
+    flex: 1;
+    border: none;
+    outline: none;
+}
+
+#btn-busca {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* O ícone que parece uma pokebolinha dentro da barra */
+.pokebola-btn{
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    cursor: pointer;
+    padding: 5px;
+    object-fit: contain;
+}
+
+.pokebola-btn:hover{
+    transform: scale(1.1) rotate(20deg);
+}
+
 
 h1{
     color: black;
@@ -178,8 +264,7 @@ img:hover{
 
 /*ÁGUA*/
 .card.agua{
-    border-top: 8px solid;
-    border-color:royalblue;
+    border-top: 8px solid royalblue;
 }
 .card.agua img{
     border-color: royalblue;
@@ -191,8 +276,7 @@ img:hover{
 
 /*BUG*/
 .card.bug{
-    border-top: 8px solid;
-    border-color: darkolivegreen;
+    border-top: 8px solid darkolivegreen;
 }
 
 .card.bug img{
@@ -201,6 +285,20 @@ img:hover{
 
 .card.bug:hover{
     box-shadow: 0 8px 20px rgba(85, 107, 47, 0.5);
+    transform: translateY(-10px);
+}
+
+/*NORMAL*/
+.card.normal{
+    border-top: 8px solid dimgray;
+}
+
+.card.normal img{
+    border-color: dimgray;
+}
+
+.card.normal:hover{
+    box-shadow: 0 8px 20px rgba(105, 105, 105, 0.5);
     transform: translateY(-10px);
 }
 
@@ -231,3 +329,4 @@ img:hover{
 .tag-voador{background-color: cadetblue;}
 .tag-agua{background-color: royalblue;}
 .tag-bug{background-color: darkolivegreen;}
+.tag-normal{background-color: dimgray;}
