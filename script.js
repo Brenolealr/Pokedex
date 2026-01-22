@@ -31,6 +31,27 @@ const pokedex = [
     /*RATTATA E RATICATE */
     {id: '019', nome: 'RATTATA', tipo1: 'normal', tipo2: ''},
     {id: '020', nome: 'RATICATE', tipo1: 'normal', tipo2: ''},
+
+    /*SPEAROW E FEAROW*/
+    {id: '021', nome: 'SPEAROW', tipo1: 'normal', tipo2: 'voador'},
+    {id: '022', nome: 'FEAROW', tipo1: 'normal', tipo2: 'voador'},
+
+    /* EKANS E ARBOK*/
+    {id: '023', nome: 'EKANS', tipo1: 'tóxico', tipo2: ''},
+    {id: '024', nome: 'ARBOK', tipo1: 'tóxico', tipo2: ''},
+    
+    /* PIKACHU E RAICHU*/
+    {id: '025', nome: 'PIKACHU', tipo1: 'eletrico', tipo2: ''},
+    {id: '026', nome: 'RAICHU', tipo1: 'eletrico', tipo2: ''},
+    
+    /* SANDSHREW E SANDSLASH*/
+    {id: '027', nome: 'SANDSHREW', tipo1: 'terra', tipo2: ''},
+    {id: '028', nome: 'SANDSLASH', tipo1: 'terra', tipo2: ''},
+    
+    /* NIDORAN, NIDORINA E NIDOQUEEN*/
+    {id: '029', nome: 'NIDORAN', tipo1: 'tóxico', tipo2: ''},
+    {id: '030', nome: 'NIDORINA', tipo1: 'tóxico', tipo2: ''},
+    {id: '031', nome: 'NIDOQUEEN', tipo1: 'tóxico', tipo2: 'terra'},
 ]
 
             // FUNÇÃO QUE DESENHA O MOTOR DO SITE
@@ -53,6 +74,7 @@ function exibirPokemons(lista){
 
                     /*BUSCA NA ABA DE PESQUISA*/
 inputBusca.addEventListener('input', () => {
+
     const termoBusca = inputBusca.value.toLowerCase();
 
     const pokemonsFiltrados = pokedex.filter(poke => {
@@ -64,5 +86,10 @@ inputBusca.addEventListener('input', () => {
 
     exibirPokemons(pokemonsFiltrados);
 });
+const btnBusca = document.getElementById('btn-busca');
+    btnBusca.addEventListener('click', () => {
+        inputBusca.value = "";
+        exibirPokemons(pokedex)
+    })
 
 exibirPokemons(pokedex)

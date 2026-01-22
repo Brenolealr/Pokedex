@@ -302,7 +302,31 @@ img:hover{
     transform: translateY(-10px);
 }
 
+/* ELETRICO */
+.card.eletrico{
+    border-top: 8px solid yellow;
+}
 
+.card.eletrico img{
+    border-color: yellow;
+}
+
+.card.eletrico:hover{
+    box-shadow: 0 8px 20px rgba(yellow);
+}
+
+/* TERRA */
+.card.terra{
+    border-top: 8px solid khaki;
+}
+
+.card.terra img{
+    border-color: khaki;
+}
+
+.card.terra:hover{
+    box-shadow: 0 8px 20px rgba(khaki);
+}
 
 /* Isso faz as tags ficarem uma do lado da outra */
 .tipos{
@@ -330,3 +354,5 @@ img:hover{
 .tag-agua{background-color: royalblue;}
 .tag-bug{background-color: darkolivegreen;}
 .tag-normal{background-color: dimgray;}
+.tag-eletrico{background-color: yellow;}
+.tag-terra{background-color: khaki;}
