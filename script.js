@@ -49,9 +49,9 @@ const pokedex = [
     {id: '028', nome: 'SANDSLASH', tipo1: 'terra', tipo2: ''},
     
     /* NIDORAN, NIDORINA E NIDOQUEEN*/
-    {id: '029', nome: 'NIDORAN', tipo1: 'tóxico', tipo2: ''},
-    {id: '030', nome: 'NIDORINA', tipo1: 'tóxico', tipo2: ''},
-    {id: '031', nome: 'NIDOQUEEN', tipo1: 'tóxico', tipo2: 'terra'},
+    {id: '029', nome: 'NIDORAN', tipo1: 'toxico', tipo2: ''},
+    {id: '030', nome: 'NIDORINA', tipo1: 'toxico', tipo2: ''},
+    {id: '031', nome: 'NIDOQUEEN', tipo1: 'toxico', tipo2: 'terra'},
 ]
 
             // FUNÇÃO QUE DESENHA O MOTOR DO SITE

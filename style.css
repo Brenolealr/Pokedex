@@ -328,6 +328,19 @@ img:hover{
     box-shadow: 0 8px 20px rgba(khaki);
 }
 
+/* TÓXICO */
+.card.toxico{
+    border-top: 8px solid purple;
+}
+
+.card.toxico img{
+    border-color: purple;
+}
+
+.card.toxico:hover{
+    box-shadow: 0 8px 20px rgba(purple);
+}
+
 /* Isso faz as tags ficarem uma do lado da outra */
 .tipos{
     display: flex;
